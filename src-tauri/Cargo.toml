@@ -1,0 +1,16 @@
+[package]
+name = "regex-tester"
+version = "0.1.0"
+edition = "2021"
+description = "Regex Tester — Foundry Tools desktop app"
+authors = ["Ross Ward"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[[bin]]
+name = "regex-tester"
+path = "src/main.rs"
